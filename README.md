@@ -10,7 +10,7 @@
 | **PROFESSOR(A):** MIZAEL SOUTO GOMES | **CÓDIGO DO ALUNO:** 10200844 |
 | **NOME DO ESTUDANTE:** GABRIEL BERNARDO REIS | |
 | **DISCIPLINA:** CULTURA DIGITAL E FUNDAMENTOS DE IA | **CÓDIGO DA TURMA:** 2102367 |
-| **DATA DE ENTREGA:** 01/12/2026 até as 17h | **VALOR:** Reg.: 16 pts |
+| **DATA DE ENTREGA:** 02/12/2026 até as 17h | **VALOR:** Reg.: 16 pts |
 | **LINK DO VÍDEO (YouTube/GitHub):** - | |
 
 **Livro de referência:** Moderna Plus – Educação Digital
